@@ -1,0 +1,5 @@
+vietnamese-corpus/data/train-00000-of-00025-21d4dafe8af77abb.parquet
+*.parquet
+*.txt
+*.csv
+*/
